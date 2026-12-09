@@ -1,0 +1,8 @@
+uuid: 433ae238-d2c9-4e2a-9d6e-dfb60fd352c1
+langcode: en
+status: true
+dependencies: {  }
+name: Other
+configEntityTypeId: component
+weight: 0
+items: {  }

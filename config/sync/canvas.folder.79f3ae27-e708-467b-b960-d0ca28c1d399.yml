@@ -1,0 +1,13 @@
+uuid: 79f3ae27-e708-467b-b960-d0ca28c1d399
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.sdc.mercury.hero-billboard
+    - canvas.component.sdc.mercury.hero-side-by-side
+name: Hero
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.mercury.hero-billboard
+  - sdc.mercury.hero-side-by-side

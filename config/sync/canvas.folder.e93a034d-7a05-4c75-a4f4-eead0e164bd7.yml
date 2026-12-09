@@ -1,0 +1,8 @@
+uuid: e93a034d-7a05-4c75-a4f4-eead0e164bd7
+langcode: en
+status: true
+dependencies: {  }
+name: Navigation
+configEntityTypeId: component
+weight: 0
+items: {  }

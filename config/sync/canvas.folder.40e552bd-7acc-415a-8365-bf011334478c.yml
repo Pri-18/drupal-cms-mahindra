@@ -1,0 +1,21 @@
+uuid: 40e552bd-7acc-415a-8365-bf011334478c
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.sdc.mercury.anchor
+    - canvas.component.sdc.mercury.badge
+    - canvas.component.sdc.mercury.blockquote
+    - canvas.component.sdc.mercury.icon
+    - canvas.component.sdc.mercury.image
+    - canvas.component.sdc.mercury.video
+name: Base
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.mercury.anchor
+  - sdc.mercury.badge
+  - sdc.mercury.blockquote
+  - sdc.mercury.icon
+  - sdc.mercury.image
+  - sdc.mercury.video
